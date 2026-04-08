@@ -70,6 +70,14 @@
     </script>
 
     <style>
+        /* Mobile Horizontal Overflow Fixes */
+        html, body {
+            overflow-x: hidden !important;
+            width: 100% !important;
+            max-width: 100vw !important;
+            position: relative;
+        }
+
         /* Custom Typography overrides to match exact specs */
         h1 { font-family: 'Montserrat', sans-serif !important; font-size: 48px !important; line-height: 48px !important; font-weight: 700 !important; color: #1D1D1D; }
         h2 { font-family: 'Montserrat', sans-serif !important; font-size: 48px !important; line-height: 48px !important; font-weight: 600 !important; }
@@ -79,6 +87,7 @@
         
         .text-body { font-family: 'Montserrat', sans-serif; font-size: 16px; line-height: 24px; font-weight: 400; color: #6D6D6D; }
         .text-tag { font-family: 'Montserrat', sans-serif !important; font-size: 14px !important; line-height: normal !important; font-weight: 700 !important; color: #7E8772 !important; }
+        .text-reference { font-family: 'Montserrat', sans-serif !important; font-size: 12px !important; line-height: 20px !important; font-weight: 400 !important; color: #6D6D6D !important; }
 
         @media (max-width: 768px) {
             h1 { font-size: 36px !important; line-height: 40px !important; }
@@ -278,37 +287,37 @@
             <h2 class="text-white text-center mb-16 uppercase tracking-wider text-2xl md:text-3xl lg:text-[32px] leading-snug reveal-up">Key Takeaways: <br><span class="font-normal opacity-90">What You Need To Know About Lower Back Pain Treatment</span></h2>
             
             <div class="space-y-6">
-                <div class="flex items-start gap-4 takeaway-item opacity-0 transform -translate-x-10">
+                <div class="flex items-start gap-4 takeaway-item opacity-0 transform translate-y-10">
                     <div class="mt-1 bg-white/20 p-1.5 rounded-full shrink-0">
                         <i data-lucide="check" class="w-5 h-5 text-white"></i>
                     </div>
                     <p class="text-lg leading-relaxed"><strong class="font-bold tracking-wide">Evidence-backed relief:</strong> Spinal manipulation shows 50% patient improvement within 2 weeks; mean pain reduction of 9.95 points on 100-point scale (Paige et al., 2017)</p>
                 </div>
-                <div class="flex items-start gap-4 takeaway-item opacity-0 transform -translate-x-10">
+                <div class="flex items-start gap-4 takeaway-item opacity-0 transform translate-y-10">
                     <div class="mt-1 bg-white/20 p-1.5 rounded-full shrink-0">
                         <i data-lucide="check" class="w-5 h-5 text-white"></i>
                     </div>
                     <p class="text-lg leading-relaxed"><strong class="font-bold tracking-wide">Root cause identification:</strong> Lower back pain stems from mechanical dysfunction including facet joint inflammation, disc degeneration, and muscle imbalances — not just "muscle strain"</p>
                 </div>
-                <div class="flex items-start gap-4 takeaway-item opacity-0 transform -translate-x-10">
+                <div class="flex items-start gap-4 takeaway-item opacity-0 transform translate-y-10">
                     <div class="mt-1 bg-white/20 p-1.5 rounded-full shrink-0">
                         <i data-lucide="check" class="w-5 h-5 text-white"></i>
                     </div>
                     <p class="text-lg leading-relaxed"><strong class="font-bold tracking-wide">Decision logic for care:</strong> If back pain has persisted beyond 6 weeks or pain radiates below the knee, seek specialized chiropractic evaluation</p>
                 </div>
-                <div class="flex items-start gap-4 takeaway-item opacity-0 transform -translate-x-10">
+                <div class="flex items-start gap-4 takeaway-item opacity-0 transform translate-y-10">
                     <div class="mt-1 bg-white/20 p-1.5 rounded-full shrink-0">
                         <i data-lucide="check" class="w-5 h-5 text-white"></i>
                     </div>
                     <p class="text-lg leading-relaxed"><strong class="font-bold tracking-wide">Treatment timeline:</strong> Clinical studies show optimal outcomes with 8–12 chiropractic treatments over 6 weeks for subacute cases</p>
                 </div>
-                <div class="flex items-start gap-4 takeaway-item opacity-0 transform -translate-x-10">
+                <div class="flex items-start gap-4 takeaway-item opacity-0 transform translate-y-10">
                     <div class="mt-1 bg-white/20 p-1.5 rounded-full shrink-0">
                         <i data-lucide="check" class="w-5 h-5 text-white"></i>
                     </div>
                     <p class="text-lg leading-relaxed"><strong class="font-bold tracking-wide">Safety profile confirmed:</strong> Serious adverse events from spinal manipulation occur in only 1 per 1–2 million treatments — safer than many common medications</p>
                 </div>
-                <div class="flex items-start gap-4 takeaway-item opacity-0 transform -translate-x-10">
+                <div class="flex items-start gap-4 takeaway-item opacity-0 transform translate-y-10">
                     <div class="mt-1 bg-white/20 p-1.5 rounded-full shrink-0 bg-red-500/80">
                         <i data-lucide="alert-triangle" class="w-5 h-5 text-white"></i>
                     </div>
@@ -859,42 +868,42 @@
         <div class="max-w-4xl mx-auto px-6">
             <div class="accordion-item border border-gray-300 rounded-lg overflow-hidden reveal-up">
                 <button class="w-full text-left p-4 flex justify-between items-center gap-4 focus:outline-none bg-transparent hover:bg-black/5 transition-colors">
-                    <h3 class="text-sm font-semibold text-body uppercase tracking-wider m-0">Clinical References</h3>
-                    <i data-lucide="chevron-down" class="w-5 h-5 text-body shrink-0 transform transition-transform duration-300 accordion-icon"></i>
+                    <h3 class="uppercase tracking-wider m-0">Clinical References</h3>
+                    <i data-lucide="chevron-down" class="w-5 h-5 text-dark shrink-0 transform transition-transform duration-300 accordion-icon"></i>
                 </button>
-                <div class="accordion-content px-6 pb-6 text-xs text-body leading-relaxed">
+                <div class="accordion-content px-6 text-reference leading-relaxed">
                     <div class="pt-6 border-t border-gray-200 space-y-3">
-                        <p class="pl-4 -indent-4">Adams, M. A., & Roughley, P. J. (2006). What is intervertebral disc degeneration, and what causes it? <em>Spine</em>, 31(18), 2151-2161.</p>
-                        <p class="pl-4 -indent-4">Assendelft, W. J., Morton, S. C., Yu, E. I., Suttorp, M. J., & Shekelle, P. G. (2003). Spinal manipulative therapy for low back pain. <em>Cochrane Database of Systematic Reviews</em>, (1), CD000447.</p>
-                        <p class="pl-4 -indent-4">Bogduk, N. (2005). Clinical anatomy of the lumbar spine and sacrum (4th ed.). Churchill Livingstone.</p>
-                        <p class="pl-4 -indent-4">Bronfort, G., Haas, M., Evans, R. L., & Bouter, L. M. (2008). Efficacy of spinal manipulation and mobilization for low back pain and neck pain: a systematic review and best evidence synthesis. <em>The Spine Journal</em>, 8(3), 213-225.</p>
-                        <p class="pl-4 -indent-4">Bronfort, G., Maiers, M. J., Evans, R. L., et al. (2011). Supervised exercise, spinal manipulation, and home exercise for chronic low back pain: a randomized clinical trial. <em>Spine</em>, 36(21), 1813-1824.</p>
-                        <p class="pl-4 -indent-4">Bronfort, G., Maiers, M. J., Evans, R. L., et al. (2012). Supervised exercise, spinal manipulation, and home exercise for chronic low back pain: a randomized clinical trial. <em>Annals of Internal Medicine</em>, 156(2), 132-140.</p>
-                        <p class="pl-4 -indent-4">Carey, T. S., Garrett, J., Jackman, A., et al. (1995). The outcomes and costs of care for acute low back pain among patients seen by primary care practitioners, chiropractors, and orthopedic surgeons. <em>New England Journal of Medicine</em>, 333(14), 913-917.</p>
-                        <p class="pl-4 -indent-4">Cassidy, J. D., Boyle, E., Côté, P., et al. (2008). Risk of vertebrobasilar stroke and chiropractic care: results of a population-based case-control and case-crossover study. <em>Spine</em>, 33(4S), S176-S183.</p>
-                        <p class="pl-4 -indent-4">Cherkin, D. C., Deyo, R. A., Battié, M., Street, J., & Barlow, W. (1998). A comparison of physical therapy, chiropractic manipulation, and provision of an educational booklet for the treatment of patients with low back pain. <em>New England Journal of Medicine</em>, 339(15), 1021-1029.</p>
-                        <p class="pl-4 -indent-4">Childs, J. D., Fritz, J. M., Flynn, T. W., et al. (2004). A clinical prediction rule to identify patients with low back pain most likely to benefit from spinal manipulation: a validation study. <em>Annals of Internal Medicine</em>, 141(12), 920-928.</p>
-                        <p class="pl-4 -indent-4">Chou, R., Qaseem, A., Snow, V., et al. (2007). Diagnosis and treatment of low back pain: a joint clinical practice guideline from the American College of Physicians and the American Pain Society. <em>Annals of Internal Medicine</em>, 147(7), 478-491.</p>
-                        <p class="pl-4 -indent-4">Coulter, I. D., Crawford, C., Hurwitz, E. L., et al. (2018). Manipulation and mobilization for treating chronic low back pain: a systematic review and meta-analysis. <em>The Spine Journal</em>, 18(6), 866-879.</p>
-                        <p class="pl-4 -indent-4">Cramer, G. D., Tuck Jr, N. R., Knudsen, J. T., et al. (2000). Effects of side-posture positioning and side-posture adjusting on the lumbar zygapophysial joints as evaluated by magnetic resonance imaging: a before and after study with randomization. <em>Journal of Manipulative and Physiological Therapeutics</em>, 23(6), 380-394.</p>
-                        <p class="pl-4 -indent-4">Deyo, R. A., & Diehl, A. K. (1988). Cancer as a cause of back pain: frequency, clinical presentation, and diagnostic strategies. <em>Journal of General Internal Medicine</em>, 3(3), 230-238.</p>
-                        <p class="pl-4 -indent-4">Flynn, T., Fritz, J., Whitman, J., et al. (2002). A clinical prediction rule for classifying patients with low back pain who demonstrate short-term improvement with spinal manipulation. <em>Spine</em>, 27(24), 2835-2843.</p>
-                        <p class="pl-4 -indent-4">Fritz, J. M., Childs, J. D., & Flynn, T. W. (2005). Pragmatic application of a clinical prediction rule in primary care to identify patients with low back pain with a good prognosis following a brief spinal manipulation intervention. <em>BMC Family Practice</em>, 6(1), 29.</p>
-                        <p class="pl-4 -indent-4">Haas, M., Sharma, R., & Stano, M. (2005). Cost-effectiveness of medical and chiropractic care for acute and chronic low back pain. <em>Journal of Manipulative and Physiological Therapeutics</em>, 28(8), 555-563.</p>
-                        <p class="pl-4 -indent-4">Haldeman, S., Kohlbeck, F. J., & McGregor, M. (1999). Risk factors and precipitating neck pain causing vertebrobasilar artery dissection after cervical trauma and spinal manipulation. <em>Spine</em>, 24(8), 785-794.</p>
-                        <p class="pl-4 -indent-4">Hartvigsen, J., Hancock, M. J., Kongsted, A., et al. (2018). What low back pain is and why we need to pay attention. <em>The Lancet</em>, 391(10137), 2356-2367.</p>
-                        <p class="pl-4 -indent-4">Hodges, P. W., & Richardson, C. A. (1996). Inefficient muscular stabilization of the lumbar spine associated with low back pain: a motor control evaluation of transversus abdominis. <em>Spine</em>, 21(22), 2640-2650.</p>
-                        <p class="pl-4 -indent-4">Hondras, M. A., Long, C. R., Cao, Y., Rowell, R. M., & Meeker, W. C. (2009). A randomized controlled trial comparing 2 types of spinal manipulation and minimal conservative medical care for adults 55 years and older with subacute or chronic low back pain. <em>Journal of Manipulative and Physiological Therapeutics</em>, 32(5), 330-343.</p>
-                        <p class="pl-4 -indent-4">Licciardone, J. C., Minotti, D. E., Gatchel, R. J., Kearns, C. M., & Singh, K. P. (2013). Osteopathic manual treatment and ultrasound therapy for chronic low back pain: a randomized controlled trial. <em>Annals of Family Medicine</em>, 11(2), 122-129.</p>
-                        <p class="pl-4 -indent-4">Meade, T. W., Dyer, S., Browne, W., Townsend, J., & Frank, A. O. (1990). Low back pain of mechanical origin: randomised comparison of chiropractic and hospital outpatient treatment. <em>BMJ</em>, 300(6737), 1431-1437.</p>
-                        <p class="pl-4 -indent-4">Paige, N. M., Miake-Lye, I. M., Booth, M. S., et al. (2017). Association of spinal manipulative therapy with clinical benefit and harm for acute low back pain: systematic review and meta-analysis. <em>JAMA</em>, 317(14), 1451-1460.</p>
-                        <p class="pl-4 -indent-4">Pengel, L. H., Herbert, R. D., Maher, C. G., & Refshauge, K. M. (2003). Acute low back pain: systematic review of its prognosis. <em>BMJ</em>, 327(7410), 323.</p>
-                        <p class="pl-4 -indent-4">Qaseem, A., Wilt, T. J., McLean, R. M., & Forciea, M. A. (2017). Noninvasive treatments for acute, subacute, and chronic low back pain: a clinical practice guideline from the American College of Physicians. <em>Annals of Internal Medicine</em>, 166(7), 514-530.</p>
-                        <p class="pl-4 -indent-4">Rubinstein, S. M., Leboeuf-Yde, C., Knol, D. L., de Koekkoek, T. E., Pfeifle, C. E., & van Tulder, M. W. (2007). The benefits outweigh the risks for patients undergoing chiropractic care for neck pain: a prospective, multicenter, cohort study. <em>Journal of Manipulative and Physiological Therapeutics</em>, 30(6), 408-418.</p>
-                        <p class="pl-4 -indent-4">Rubinstein, S. M., Terwee, C. B., Assendelft, W. J., de Boer, M. R., & van Tulder, M. W. (2012). Spinal manipulative therapy for acute low-back pain. <em>Cochrane Database of Systematic Reviews</em>, (9), CD008880.</p>
-                        <p class="pl-4 -indent-4">Rubinstein, S. M., van Middelkoop, M., Assendelft, W. J., de Boer, M. R., & van Tulder, M. W. (2011). Spinal manipulative therapy for chronic low-back pain. <em>Cochrane Database of Systematic Reviews</em>, (2), CD008112.</p>
-                        <p class="pl-4 -indent-4">UK BEAM Trial Team. (2004). United Kingdom back pain exercise and manipulation (UK BEAM) randomised trial: effectiveness of physical treatments for back pain in primary care. <em>BMJ</em>, 329(7479), 1377.</p>
-                        <p class="pl-4 -indent-4">Woolf, C. J. (2011). Central sensitization: implications for the diagnosis and treatment of pain. <em>Pain</em>, 152(3), S2-S15.</p>
+                        <p class="pl-4 -indent-4 text-reference">Adams, M. A., & Roughley, P. J. (2006). What is intervertebral disc degeneration, and what causes it? <em>Spine</em>, 31(18), 2151-2161.</p>
+                        <p class="pl-4 -indent-4 text-reference">Assendelft, W. J., Morton, S. C., Yu, E. I., Suttorp, M. J., & Shekelle, P. G. (2003). Spinal manipulative therapy for low back pain. <em>Cochrane Database of Systematic Reviews</em>, (1), CD000447.</p>
+                        <p class="pl-4 -indent-4 text-reference">Bogduk, N. (2005). Clinical anatomy of the lumbar spine and sacrum (4th ed.). Churchill Livingstone.</p>
+                        <p class="pl-4 -indent-4 text-reference">Bronfort, G., Haas, M., Evans, R. L., & Bouter, L. M. (2008). Efficacy of spinal manipulation and mobilization for low back pain and neck pain: a systematic review and best evidence synthesis. <em>The Spine Journal</em>, 8(3), 213-225.</p>
+                        <p class="pl-4 -indent-4 text-reference">Bronfort, G., Maiers, M. J., Evans, R. L., et al. (2011). Supervised exercise, spinal manipulation, and home exercise for chronic low back pain: a randomized clinical trial. <em>Spine</em>, 36(21), 1813-1824.</p>
+                        <p class="pl-4 -indent-4 text-reference">Bronfort, G., Maiers, M. J., Evans, R. L., et al. (2012). Supervised exercise, spinal manipulation, and home exercise for chronic low back pain: a randomized clinical trial. <em>Annals of Internal Medicine</em>, 156(2), 132-140.</p>
+                        <p class="pl-4 -indent-4 text-reference">Carey, T. S., Garrett, J., Jackman, A., et al. (1995). The outcomes and costs of care for acute low back pain among patients seen by primary care practitioners, chiropractors, and orthopedic surgeons. <em>New England Journal of Medicine</em>, 333(14), 913-917.</p>
+                        <p class="pl-4 -indent-4 text-reference">Cassidy, J. D., Boyle, E., Côté, P., et al. (2008). Risk of vertebrobasilar stroke and chiropractic care: results of a population-based case-control and case-crossover study. <em>Spine</em>, 33(4S), S176-S183.</p>
+                        <p class="pl-4 -indent-4 text-reference">Cherkin, D. C., Deyo, R. A., Battié, M., Street, J., & Barlow, W. (1998). A comparison of physical therapy, chiropractic manipulation, and provision of an educational booklet for the treatment of patients with low back pain. <em>New England Journal of Medicine</em>, 339(15), 1021-1029.</p>
+                        <p class="pl-4 -indent-4 text-reference">Childs, J. D., Fritz, J. M., Flynn, T. W., et al. (2004). A clinical prediction rule to identify patients with low back pain most likely to benefit from spinal manipulation: a validation study. <em>Annals of Internal Medicine</em>, 141(12), 920-928.</p>
+                        <p class="pl-4 -indent-4 text-reference">Chou, R., Qaseem, A., Snow, V., et al. (2007). Diagnosis and treatment of low back pain: a joint clinical practice guideline from the American College of Physicians and the American Pain Society. <em>Annals of Internal Medicine</em>, 147(7), 478-491.</p>
+                        <p class="pl-4 -indent-4 text-reference">Coulter, I. D., Crawford, C., Hurwitz, E. L., et al. (2018). Manipulation and mobilization for treating chronic low back pain: a systematic review and meta-analysis. <em>The Spine Journal</em>, 18(6), 866-879.</p>
+                        <p class="pl-4 -indent-4 text-reference">Cramer, G. D., Tuck Jr, N. R., Knudsen, J. T., et al. (2000). Effects of side-posture positioning and side-posture adjusting on the lumbar zygapophysial joints as evaluated by magnetic resonance imaging: a before and after study with randomization. <em>Journal of Manipulative and Physiological Therapeutics</em>, 23(6), 380-394.</p>
+                        <p class="pl-4 -indent-4 text-reference">Deyo, R. A., & Diehl, A. K. (1988). Cancer as a cause of back pain: frequency, clinical presentation, and diagnostic strategies. <em>Journal of General Internal Medicine</em>, 3(3), 230-238.</p>
+                        <p class="pl-4 -indent-4 text-reference">Flynn, T., Fritz, J., Whitman, J., et al. (2002). A clinical prediction rule for classifying patients with low back pain who demonstrate short-term improvement with spinal manipulation. <em>Spine</em>, 27(24), 2835-2843.</p>
+                        <p class="pl-4 -indent-4 text-reference">Fritz, J. M., Childs, J. D., & Flynn, T. W. (2005). Pragmatic application of a clinical prediction rule in primary care to identify patients with low back pain with a good prognosis following a brief spinal manipulation intervention. <em>BMC Family Practice</em>, 6(1), 29.</p>
+                        <p class="pl-4 -indent-4 text-reference">Haas, M., Sharma, R., & Stano, M. (2005). Cost-effectiveness of medical and chiropractic care for acute and chronic low back pain. <em>Journal of Manipulative and Physiological Therapeutics</em>, 28(8), 555-563.</p>
+                        <p class="pl-4 -indent-4 text-reference">Haldeman, S., Kohlbeck, F. J., & McGregor, M. (1999). Risk factors and precipitating neck pain causing vertebrobasilar artery dissection after cervical trauma and spinal manipulation. <em>Spine</em>, 24(8), 785-794.</p>
+                        <p class="pl-4 -indent-4 text-reference">Hartvigsen, J., Hancock, M. J., Kongsted, A., et al. (2018). What low back pain is and why we need to pay attention. <em>The Lancet</em>, 391(10137), 2356-2367.</p>
+                        <p class="pl-4 -indent-4 text-reference">Hodges, P. W., & Richardson, C. A. (1996). Inefficient muscular stabilization of the lumbar spine associated with low back pain: a motor control evaluation of transversus abdominis. <em>Spine</em>, 21(22), 2640-2650.</p>
+                        <p class="pl-4 -indent-4 text-reference">Hondras, M. A., Long, C. R., Cao, Y., Rowell, R. M., & Meeker, W. C. (2009). A randomized controlled trial comparing 2 types of spinal manipulation and minimal conservative medical care for adults 55 years and older with subacute or chronic low back pain. <em>Journal of Manipulative and Physiological Therapeutics</em>, 32(5), 330-343.</p>
+                        <p class="pl-4 -indent-4 text-reference">Licciardone, J. C., Minotti, D. E., Gatchel, R. J., Kearns, C. M., & Singh, K. P. (2013). Osteopathic manual treatment and ultrasound therapy for chronic low back pain: a randomized controlled trial. <em>Annals of Family Medicine</em>, 11(2), 122-129.</p>
+                        <p class="pl-4 -indent-4 text-reference">Meade, T. W., Dyer, S., Browne, W., Townsend, J., & Frank, A. O. (1990). Low back pain of mechanical origin: randomised comparison of chiropractic and hospital outpatient treatment. <em>BMJ</em>, 300(6737), 1431-1437.</p>
+                        <p class="pl-4 -indent-4 text-reference">Paige, N. M., Miake-Lye, I. M., Booth, M. S., et al. (2017). Association of spinal manipulative therapy with clinical benefit and harm for acute low back pain: systematic review and meta-analysis. <em>JAMA</em>, 317(14), 1451-1460.</p>
+                        <p class="pl-4 -indent-4 text-reference">Pengel, L. H., Herbert, R. D., Maher, C. G., & Refshauge, K. M. (2003). Acute low back pain: systematic review of its prognosis. <em>BMJ</em>, 327(7410), 323.</p>
+                        <p class="pl-4 -indent-4 text-reference">Qaseem, A., Wilt, T. J., McLean, R. M., & Forciea, M. A. (2017). Noninvasive treatments for acute, subacute, and chronic low back pain: a clinical practice guideline from the American College of Physicians. <em>Annals of Internal Medicine</em>, 166(7), 514-530.</p>
+                        <p class="pl-4 -indent-4 text-reference">Rubinstein, S. M., Leboeuf-Yde, C., Knol, D. L., de Koekkoek, T. E., Pfeifle, C. E., & van Tulder, M. W. (2007). The benefits outweigh the risks for patients undergoing chiropractic care for neck pain: a prospective, multicenter, cohort study. <em>Journal of Manipulative and Physiological Therapeutics</em>, 30(6), 408-418.</p>
+                        <p class="pl-4 -indent-4 text-reference">Rubinstein, S. M., Terwee, C. B., Assendelft, W. J., de Boer, M. R., & van Tulder, M. W. (2012). Spinal manipulative therapy for acute low-back pain. <em>Cochrane Database of Systematic Reviews</em>, (9), CD008880.</p>
+                        <p class="pl-4 -indent-4 text-reference">Rubinstein, S. M., van Middelkoop, M., Assendelft, W. J., de Boer, M. R., & van Tulder, M. W. (2011). Spinal manipulative therapy for chronic low-back pain. <em>Cochrane Database of Systematic Reviews</em>, (2), CD008112.</p>
+                        <p class="pl-4 -indent-4 text-reference">UK BEAM Trial Team. (2004). United Kingdom back pain exercise and manipulation (UK BEAM) randomised trial: effectiveness of physical treatments for back pain in primary care. <em>BMJ</em>, 329(7479), 1377.</p>
+                        <p class="pl-4 -indent-4 text-reference">Woolf, C. J. (2011). Central sensitization: implications for the diagnosis and treatment of pain. <em>Pain</em>, 152(3), S2-S15.</p>
                     </div>
                 </div>
             </div>
@@ -908,9 +917,10 @@
                 <div class="text-3xl font-bold text-white tracking-tight mb-4">EWC<span class="text-sage">.</span></div>
                 <p class="text-gray-400 text-sm leading-relaxed mb-6">Elite Wellness Chiropractic — Bee Cave's trusted corrective care clinic focused on addressing root causes, not just symptoms.</p>
                 <div class="flex gap-4">
-                    <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-sage hover:-translate-y-1 transition-all"><i data-lucide="instagram" class="w-5 h-5"></i></a>
-                    <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-sage hover:-translate-y-1 transition-all"><i data-lucide="facebook" class="w-5 h-5"></i></a>
-                    <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-sage hover:-translate-y-1 transition-all"><i data-lucide="youtube" class="w-5 h-5"></i></a>
+                    <a href="https://www.facebook.com/EliteWellnessChiropractic" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-black text-white flex items-center justify-center hover:bg-sage hover:-translate-y-1 transition-all" style="color: white;"><i data-lucide="facebook" class="w-5 h-5"></i></a>
+                    <a href="https://www.instagram.com/elitewellnesschiro/" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-black text-white flex items-center justify-center hover:bg-sage hover:-translate-y-1 transition-all" style="color: white;"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                    <a href="https://www.linkedin.com/company/elite-wellness-chiropractic/" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-black text-white flex items-center justify-center hover:bg-sage hover:-translate-y-1 transition-all" style="color: white;"><i data-lucide="linkedin" class="w-5 h-5"></i></a>
+                    <a href="https://www.youtube.com/@DrMikalaBooher" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-black text-white flex items-center justify-center hover:bg-sage hover:-translate-y-1 transition-all" style="color: white;"><i data-lucide="youtube" class="w-5 h-5"></i></a>
                 </div>
             </div>
             
@@ -975,6 +985,7 @@
 
         mobileMenuBtn.addEventListener('click', () => {
             mobileMenu.classList.remove('hidden');
+            document.body.style.overflow = 'hidden'; // Stop background scrolling
             setTimeout(() => {
                 mobileMenu.classList.remove('translate-x-full');
             }, 10);
@@ -982,6 +993,7 @@
 
         closeMenuBtn.addEventListener('click', () => {
             mobileMenu.classList.add('translate-x-full');
+            document.body.style.overflow = ''; // Restore background scrolling
             setTimeout(() => {
                 mobileMenu.classList.add('hidden');
             }, 300);
@@ -1092,14 +1104,14 @@
                 });
             });
 
-            // Key Takeaways Stagger reveal
+            // Key Takeaways Stagger reveal (Changed to vertical slide to prevent mobile horizontal overflow)
             gsap.to('.takeaway-item', {
                 scrollTrigger: {
                     trigger: '#takeaways',
                     start: "top 70%",
                 },
                 opacity: 1,
-                x: 0,
+                y: 0,
                 duration: 0.6,
                 stagger: 0.1,
                 ease: "power2.out"
